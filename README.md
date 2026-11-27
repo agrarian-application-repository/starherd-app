@@ -18,7 +18,7 @@ and receive concise, evidence-linked answers.
 
 STAR-HERD follows a distributed edge-satellite-cloud architecture.
 
-- Node 1: UAV/edge-based GPU inference and context delivery.
+- Node 1: UAV/edge-based offline GPU inference and context delivery.
 - Node 2: AGRARIAN satellite Testbed semantic backend,
   running on Linux/AMD64 without requiring a GPU.
 - Node 3: Farmer-facing application hosted separately.
