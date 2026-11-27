@@ -1,0 +1,149 @@
+{
+  "schema_version": "star-herd-question-palette/v0.1",
+  "palette_id": "star_herd_farmer_questions_v1",
+  "profile_id": "star-herd",
+  "domain": "livestock_monitoring",
+  "request_schema_version": "farmer-query-request/v0.1",
+  "default_language": "en",
+  "questions": [
+    {
+      "display_order": 1,
+      "short_label": "Check isolation",
+      "question_id": "question_star_herd_isolation_v1",
+      "question_text": "Are any animals separated from the herd?",
+      "intent": "detect_isolation",
+      "input_mode": "predefined",
+      "scope": {
+        "policy": "active_context",
+        "mission_id_source": "active_mission",
+        "session_id_source": "active_session_or_null",
+        "context_payload_refs_source": "selected_payloads_or_empty"
+      },
+      "language": "en",
+      "expected_answer_type": "free_text",
+      "topic_filters": [
+        "isolation"
+      ],
+      "answer_template": {
+        "template_id": "answer_star_herd_isolation_v1",
+        "no_match_template_id": "answer_star_herd_no_isolation_match_v1",
+        "parameter_keys": [
+          "finding_count",
+          "latest_observed_at",
+          "latest_summary"
+        ]
+      }
+    },
+    {
+      "display_order": 2,
+      "short_label": "Check lameness",
+      "question_id": "question_star_herd_lameness_v1",
+      "question_text": "Did the latest check show signs of lameness?",
+      "intent": "check_lameness",
+      "input_mode": "predefined",
+      "scope": {
+        "policy": "active_context",
+        "mission_id_source": "active_mission",
+        "session_id_source": "active_session_or_null",
+        "context_payload_refs_source": "selected_payloads_or_empty"
+      },
+      "language": "en",
+      "expected_answer_type": "free_text",
+      "topic_filters": [
+        "lameness"
+      ],
+      "answer_template": {
+        "template_id": "answer_star_herd_lameness_v1",
+        "no_match_template_id": "answer_star_herd_no_lameness_match_v1",
+        "parameter_keys": [
+          "finding_count",
+          "latest_observed_at",
+          "latest_summary"
+        ]
+      }
+    },
+    {
+      "display_order": 3,
+      "short_label": "Latest observation",
+      "question_id": "question_star_herd_latest_observation_v1",
+      "question_text": "What was observed during the latest herd check?",
+      "intent": "summarize_latest_observation",
+      "input_mode": "predefined",
+      "scope": {
+        "policy": "active_context",
+        "mission_id_source": "active_mission",
+        "session_id_source": "active_session_or_null",
+        "context_payload_refs_source": "selected_payloads_or_empty"
+      },
+      "language": "en",
+      "expected_answer_type": "free_text",
+      "topic_filters": [
+        "latest_observation"
+      ],
+      "answer_template": {
+        "template_id": "answer_star_herd_latest_observation_v1",
+        "no_match_template_id": "answer_star_herd_no_latest_observation_v1",
+        "parameter_keys": [
+          "observed_at",
+          "observation_summary"
+        ]
+      }
+    },
+    {
+      "display_order": 4,
+      "short_label": "Mission summary",
+      "question_id": "question_star_herd_mission_summary_v1",
+      "question_text": "Can you summarize the current mission?",
+      "intent": "summarize_mission",
+      "input_mode": "predefined",
+      "scope": {
+        "policy": "active_mission",
+        "mission_id_source": "active_mission",
+        "session_id_source": "null",
+        "context_payload_refs_source": "all_eligible_in_mission"
+      },
+      "language": "en",
+      "expected_answer_type": "free_text",
+      "topic_filters": [
+        "mission_summary"
+      ],
+      "answer_template": {
+        "template_id": "answer_star_herd_mission_summary_v1",
+        "no_match_template_id": "answer_star_herd_no_mission_context_v1",
+        "parameter_keys": [
+          "summary_text",
+          "observation_count",
+          "review_needed_count"
+        ]
+      }
+    },
+    {
+      "display_order": 5,
+      "short_label": "Needs review",
+      "question_id": "question_star_herd_observations_needing_review_v1",
+      "question_text": "Which observations need my review?",
+      "intent": "show_observations_needing_review",
+      "input_mode": "predefined",
+      "scope": {
+        "policy": "active_context",
+        "mission_id_source": "active_mission",
+        "session_id_source": "active_session_or_null",
+        "context_payload_refs_source": "selected_payloads_or_empty"
+      },
+      "language": "en",
+      "expected_answer_type": "free_text",
+      "topic_filters": [
+        "review_needed"
+      ],
+      "answer_template": {
+        "template_id": "answer_star_herd_observations_needing_review_v1",
+        "no_match_template_id": "answer_star_herd_no_review_needed_v1",
+        "parameter_keys": [
+          "review_needed_count",
+          "latest_observed_at",
+          "review_summary"
+        ]
+      }
+    }
+  ]
+}

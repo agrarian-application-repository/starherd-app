@@ -1,0 +1,764 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://star-herd.example/schemas/semantic_retrieval_response.schema.json",
+  "title": "Semantic Retrieval Response",
+  "description": "Structured retrieval evidence and optional answer presentation returned for a controlled STAR-HERD Farmer Application farmer query.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "response_id",
+    "request_id",
+    "generated_at",
+    "status",
+    "query",
+    "scope",
+    "retrieval",
+    "matches",
+    "answer"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "semantic-retrieval-response/v0.1"
+    },
+    "response_id": {
+      "$ref": "#/$defs/id"
+    },
+    "request_id": {
+      "$ref": "#/$defs/id"
+    },
+    "generated_at": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "status": {
+      "enum": [
+        "matches_found",
+        "no_matches"
+      ]
+    },
+    "query": {
+      "$ref": "#/$defs/query"
+    },
+    "scope": {
+      "$ref": "#/$defs/scope"
+    },
+    "retrieval": {
+      "$ref": "#/$defs/retrieval"
+    },
+    "matches": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "$ref": "#/$defs/match"
+      }
+    },
+    "answer": {
+      "$ref": "#/$defs/answer"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Namespaced experimental extensions. Stable additions require a schema version change.",
+      "propertyNames": {
+        "$ref": "#/$defs/key"
+      },
+      "additionalProperties": {
+        "type": "object"
+      },
+      "maxProperties": 10
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "matches_found"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "matches": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "no_matches"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "matches": {
+            "maxItems": 0
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "key": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "language": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 35,
+      "pattern": "^[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"
+    },
+    "id_array": {
+      "type": "array",
+      "maxItems": 64,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "label": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/key"
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mission_id",
+        "session_id"
+      ],
+      "properties": {
+        "mission_id": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "session_id": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "anyOf": [
+        {
+          "properties": {
+            "mission_id": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        },
+        {
+          "properties": {
+            "session_id": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        }
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mission_id",
+        "session_id",
+        "context_payload_refs"
+      ],
+      "properties": {
+        "mission_id": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "session_id": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "context_payload_refs": {
+          "$ref": "#/$defs/id_array"
+        }
+      },
+      "anyOf": [
+        {
+          "properties": {
+            "mission_id": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        },
+        {
+          "properties": {
+            "session_id": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question_id",
+        "intent",
+        "domain",
+        "language"
+      ],
+      "properties": {
+        "question_id": {
+          "$ref": "#/$defs/id"
+        },
+        "intent": {
+          "$ref": "#/$defs/key"
+        },
+        "domain": {
+          "$ref": "#/$defs/key"
+        },
+        "profile_id": {
+          "$ref": "#/$defs/id"
+        },
+        "language": {
+          "$ref": "#/$defs/language"
+        }
+      }
+    },
+    "retrieval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "strategy",
+        "matched_count",
+        "returned_count",
+        "truncated"
+      ],
+      "properties": {
+        "strategy": {
+          "enum": [
+            "exact_reference",
+            "metadata_filter",
+            "semantic",
+            "hybrid"
+          ]
+        },
+        "matched_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "returned_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20
+        },
+        "truncated": {
+          "type": "boolean"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "source_type"
+      ],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/id"
+        },
+        "source_type": {
+          "$ref": "#/$defs/key"
+        }
+      }
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "latitude": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        "altitude_m": {
+          "type": "number"
+        },
+        "accuracy_m": {
+          "type": "number",
+          "minimum": 0
+        },
+        "named_area": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "geometry_ref": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "latitude",
+            "longitude"
+          ]
+        },
+        {
+          "required": [
+            "named_area"
+          ]
+        },
+        {
+          "required": [
+            "geometry_ref"
+          ]
+        }
+      ]
+    },
+    "text_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "language"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "language": {
+          "$ref": "#/$defs/language"
+        }
+      }
+    },
+    "event_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "description",
+        "language"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "language": {
+          "$ref": "#/$defs/language"
+        }
+      }
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "subject_ref",
+        "subject_type"
+      ],
+      "properties": {
+        "subject_ref": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "subject_type": {
+          "$ref": "#/$defs/key"
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        }
+      }
+    },
+    "scalar_attributes": {
+      "type": "object",
+      "maxProperties": 32,
+      "propertyNames": {
+        "$ref": "#/$defs/key"
+      },
+      "additionalProperties": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    "observation_match": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "observation_id",
+        "observation_type",
+        "label",
+        "summary",
+        "observed_at",
+        "evidence_refs"
+      ],
+      "properties": {
+        "observation_id": {
+          "$ref": "#/$defs/id"
+        },
+        "observation_type": {
+          "$ref": "#/$defs/key"
+        },
+        "label": {
+          "$ref": "#/$defs/key"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "observed_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "subject": {
+          "$ref": "#/$defs/subject"
+        },
+        "location": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/location"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_refs": {
+          "$ref": "#/$defs/id_array"
+        },
+        "attributes": {
+          "$ref": "#/$defs/scalar_attributes"
+        }
+      }
+    },
+    "related_event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event_id"
+      ],
+      "properties": {
+        "event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "alert_refs": {
+          "$ref": "#/$defs/id_array"
+        },
+        "event_type": {
+          "$ref": "#/$defs/key"
+        },
+        "event_category": {
+          "$ref": "#/$defs/key"
+        },
+        "status": {
+          "enum": [
+            "candidate",
+            "active",
+            "resolved",
+            "dismissed",
+            "archived"
+          ]
+        },
+        "review_status": {
+          "enum": [
+            "unreviewed",
+            "in_review",
+            "confirmed",
+            "rejected",
+            "needs_more_evidence"
+          ]
+        },
+        "observed_at": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/timestamp"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "summary": {
+          "$ref": "#/$defs/event_summary"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      }
+    },
+    "match": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "match_id",
+        "rank",
+        "context_payload_id",
+        "context",
+        "profile_id",
+        "observed_at",
+        "matched_topics",
+        "summary",
+        "observation_matches",
+        "related_events",
+        "evidence_refs",
+        "source",
+        "location"
+      ],
+      "properties": {
+        "match_id": {
+          "$ref": "#/$defs/id"
+        },
+        "rank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "context_payload_id": {
+          "$ref": "#/$defs/id"
+        },
+        "context": {
+          "$ref": "#/$defs/context"
+        },
+        "profile_id": {
+          "$ref": "#/$defs/id"
+        },
+        "observed_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "matched_topics": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 32,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/key"
+          }
+        },
+        "similarity_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "retrieval_confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "summary": {
+          "$ref": "#/$defs/text_summary"
+        },
+        "observation_matches": {
+          "type": "array",
+          "maxItems": 25,
+          "items": {
+            "$ref": "#/$defs/observation_match"
+          }
+        },
+        "related_events": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {
+            "$ref": "#/$defs/related_event"
+          }
+        },
+        "evidence_refs": {
+          "$ref": "#/$defs/id_array"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "location": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/location"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "template": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "template_id",
+        "parameters"
+      ],
+      "properties": {
+        "template_id": {
+          "$ref": "#/$defs/id"
+        },
+        "parameters": {
+          "$ref": "#/$defs/scalar_attributes"
+        }
+      }
+    },
+    "template_answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "language",
+        "supporting_match_refs",
+        "template"
+      ],
+      "properties": {
+        "mode": {
+          "const": "template"
+        },
+        "language": {
+          "$ref": "#/$defs/language"
+        },
+        "supporting_match_refs": {
+          "$ref": "#/$defs/id_array"
+        },
+        "template": {
+          "$ref": "#/$defs/template"
+        }
+      }
+    },
+    "service_generated_answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "language",
+        "supporting_match_refs",
+        "text"
+      ],
+      "properties": {
+        "mode": {
+          "const": "service_generated"
+        },
+        "language": {
+          "$ref": "#/$defs/language"
+        },
+        "supporting_match_refs": {
+          "$ref": "#/$defs/id_array"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        }
+      }
+    },
+    "no_answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "language",
+        "supporting_match_refs",
+        "reason"
+      ],
+      "properties": {
+        "mode": {
+          "const": "none"
+        },
+        "language": {
+          "$ref": "#/$defs/language"
+        },
+        "supporting_match_refs": {
+          "$ref": "#/$defs/id_array"
+        },
+        "reason": {
+          "$ref": "#/$defs/key"
+        }
+      }
+    },
+    "answer": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/template_answer"
+        },
+        {
+          "$ref": "#/$defs/service_generated_answer"
+        },
+        {
+          "$ref": "#/$defs/no_answer"
+        }
+      ]
+    }
+  }
+}

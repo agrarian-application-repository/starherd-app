@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://star-herd.example/schemas/farmer_query_request.schema.json",
+  "title": "Farmer Query Request",
+  "description": "Structured request for a predefined or controlled farmer question over already received STAR-HERD context.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "request_id",
+    "submitted_at",
+    "question",
+    "scope",
+    "domain",
+    "language",
+    "expected_answer_type"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "farmer-query-request/v0.1"
+    },
+    "request_id": {
+      "$ref": "#/$defs/id"
+    },
+    "submitted_at": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "question": {
+      "$ref": "#/$defs/question"
+    },
+    "scope": {
+      "$ref": "#/$defs/scope"
+    },
+    "domain": {
+      "$ref": "#/$defs/key"
+    },
+    "profile_id": {
+      "$ref": "#/$defs/id"
+    },
+    "language": {
+      "$ref": "#/$defs/language"
+    },
+    "expected_answer_type": {
+      "const": "free_text"
+    },
+    "topic_filters": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/key"
+      }
+    },
+    "assistant_interaction_id": {
+      "$ref": "#/$defs/id"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Namespaced experimental extensions. Stable additions require a schema version change.",
+      "propertyNames": {
+        "$ref": "#/$defs/key"
+      },
+      "additionalProperties": {
+        "type": "object"
+      },
+      "maxProperties": 10
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "key": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "language": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 35,
+      "pattern": "^[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"
+    },
+    "id_array": {
+      "type": "array",
+      "maxItems": 64,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question_id",
+        "question_text",
+        "intent",
+        "input_mode"
+      ],
+      "properties": {
+        "question_id": {
+          "$ref": "#/$defs/id"
+        },
+        "question_text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "intent": {
+          "$ref": "#/$defs/key"
+        },
+        "input_mode": {
+          "enum": [
+            "predefined",
+            "controlled_text"
+          ]
+        }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mission_id",
+        "session_id",
+        "context_payload_refs"
+      ],
+      "properties": {
+        "mission_id": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "session_id": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "context_payload_refs": {
+          "$ref": "#/$defs/id_array"
+        }
+      },
+      "anyOf": [
+        {
+          "properties": {
+            "mission_id": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        },
+        {
+          "properties": {
+            "session_id": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

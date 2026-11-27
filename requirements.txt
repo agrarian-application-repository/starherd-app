@@ -1,0 +1,7 @@
+# Separate Python 3.11 CDS profile; the historical demo requirements are retained.
+fastapi==0.141.1
+httpx==0.28.1
+jsonschema==4.26.0
+sentence-transformers==5.7.0
+uvicorn==0.52.3
+psycopg[binary]==3.3.6

@@ -1,0 +1,154 @@
+name: STAR-HERD CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+    inputs:
+      build_node2:
+        description: Build and verify the Node 2 container
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate application source
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate Python and JSON files
+        run: |
+          python - <<'PY'
+          import ast
+          import json
+          from pathlib import Path
+
+          for path in Path(".").rglob("*.py"):
+              ast.parse(path.read_text(), filename=str(path))
+
+          for path in Path(".").rglob("*.json"):
+              json.loads(path.read_text())
+
+          print("Source validation passed.")
+          PY
+
+      - name: Validate shell scripts
+        run: |
+          find . -type f -name '*.sh' -exec bash -c 'for script; do bash -n "$script" || exit 1; done' _ {} +
+
+      - name: Validate configuration templates
+        run: |
+          python -B configuration/check_templates.py
+
+  node2:
+    name: Build and verify Node 2 container
+    needs: validate
+    if: |
+      (github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'workflow_dispatch' && inputs.build_node2)
+    permissions:
+      contents: read
+      packages: write
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Prepare pinned embedding model
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          import os
+          import shutil
+          import urllib.request
+          from urllib.parse import quote
+          from pathlib import Path
+
+          lock = json.loads(
+              Path("src/node2/deployment/model-lock.json").read_text()
+          )
+
+          repo = "sentence-transformers/all-MiniLM-L6-v2"
+          revision = lock["revision"]
+          root = Path(os.environ["RUNNER_TEMP"]) / "starherd-model"
+          root.mkdir(exist_ok=False)
+
+          for name, expected in lock["files"].items():
+              relative = Path(name)
+              assert not relative.is_absolute()
+              assert ".." not in relative.parts
+
+              target = root / relative
+              target.parent.mkdir(parents=True, exist_ok=True)
+
+              url = (
+                  f"https://huggingface.co/{repo}/resolve/"
+                  f"{revision}/{quote(name, safe='/')}"
+              )
+
+              with urllib.request.urlopen(url, timeout=120) as response:
+                  with target.open("wb") as output:
+                      shutil.copyfileobj(response, output)
+
+              digest = hashlib.sha256(target.read_bytes()).hexdigest()
+
+              if digest != expected:
+                  raise SystemExit(f"Model integrity failure: {name}")
+
+          print("Pinned embedding model verified.")
+          PY
+
+      - name: Build and verify container
+        run: |
+          VERSION="0.2.0-cds-ci.${GITHUB_RUN_ID}.${GITHUB_RUN_ATTEMPT}"
+
+          python src/node2/deployment/build_candidate.py \
+            --version "$VERSION" \
+            --model-directory "$RUNNER_TEMP/starherd-model"
+
+          echo "NODE2_IMAGE=star-herd-semantic-backend:$VERSION" >> "$GITHUB_ENV"
+
+      - name: Authenticate with AGRARIAN container registry
+        if: github.ref == 'refs/heads/main' && github.repository == 'agrarian-application-repository/starherd-app'
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish validated Node 2 image
+        if: github.ref == 'refs/heads/main' && github.repository == 'agrarian-application-repository/starherd-app'
+        run: |
+          set -euo pipefail
+
+          IMAGE="ghcr.io/agrarian-application-repository/starherd-app"
+
+          test "$(docker image inspect -f '{{.Architecture}}' "$NODE2_IMAGE")" = "amd64"
+
+          docker tag "$NODE2_IMAGE" "$IMAGE:sha-${GITHUB_SHA}"
+          docker tag "$NODE2_IMAGE" "$IMAGE:latest"
+
+          docker push "$IMAGE:sha-${GITHUB_SHA}"
+          docker push "$IMAGE:latest"
+
+          echo "STAR-HERD Node 2 published successfully."

@@ -1,0 +1,79 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+dist/
+build/
+*.egg-info/
+generated/
+
+# STAR-HERD — local runtime and development artifacts
+.DS_Store
+.venv*/
+venv*/
+__MACOSX/
+
+# Local backups and temporary files
+/backups/
+*.backup
+*.backup-*
+*.before-*
+*.pre-stage*
+*.bak
+*.tmp
+
+# Runtime databases
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Private configuration and credentials
+*.env
+*.env.*
+!*.env.example
+*.pem
+*.key
+*.psk
+wg-agrarian-*.conf
+
+# Generated artifacts
+/generated/
+*.tar
+*.tar.gz
+*.zip
+
+# Model weights — packaged separately
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Private CDS runtime configuration
+services.json
+services.local.json
+services.private.json
+
+# Private VPN configuration and authentication
+*.ovpn
+*.conf
+*.psk
+*.p12
+*.pfx
+*.mobileconfig
+*.wireguard
+vpn/
+private/
+secrets/
+credentials/
