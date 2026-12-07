@@ -1,0 +1,2183 @@
+{
+  "scope": "Node 2 AGRARIAN",
+  "debian_source_entries": [
+    {
+      "source_package": "acl",
+      "source_version": "2.3.2-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/acl/2.3.2-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "2674394a4061791c77d80fd2089a39c3675a5980",
+          "filenames": [
+            "acl_2.3.2.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/2674394a4061791c77d80fd2089a39c3675a5980"
+        },
+        {
+          "archive_hash": "884c1cae6bbc52db9deba2f5523f6624df796201",
+          "filenames": [
+            "acl_2.3.2.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/884c1cae6bbc52db9deba2f5523f6624df796201"
+        },
+        {
+          "archive_hash": "a69f6cb6c5eeb21e17debd698968c5c9c03782b6",
+          "filenames": [
+            "acl_2.3.2-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a69f6cb6c5eeb21e17debd698968c5c9c03782b6"
+        },
+        {
+          "archive_hash": "a78c0a5e511ee122ba5976bbd7cabeff0fd7cbe6",
+          "filenames": [
+            "acl_2.3.2-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a78c0a5e511ee122ba5976bbd7cabeff0fd7cbe6"
+        }
+      ],
+      "response_sha256": "d854b3bb26ab6f91235e868521124c747f995807d17b128005817b44ed6803e7",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "adduser",
+      "source_version": "3.152",
+      "metadata_url": "https://snapshot.debian.org/mr/package/adduser/3.152/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "1f7740730d3efc9b2346155b0412a4dc9982106f",
+          "filenames": [
+            "adduser_3.152.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/1f7740730d3efc9b2346155b0412a4dc9982106f"
+        },
+        {
+          "archive_hash": "bdab140a97be1a3e233bb499af126b6b6ff781ea",
+          "filenames": [
+            "adduser_3.152.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/bdab140a97be1a3e233bb499af126b6b6ff781ea"
+        }
+      ],
+      "response_sha256": "9e609e3f512801bd78d5bb9e62ee56eabc2225bf45634bb9319a8a77ed1f9160",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "apt",
+      "source_version": "3.0.4",
+      "metadata_url": "https://snapshot.debian.org/mr/package/apt/3.0.4/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "10cfc55acc4632dce0336edd1a40ad51b46ea50a",
+          "filenames": [
+            "apt_3.0.4.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/10cfc55acc4632dce0336edd1a40ad51b46ea50a"
+        },
+        {
+          "archive_hash": "b1e9d1bda2a44fef4ea8db7e78c7b89765905631",
+          "filenames": [
+            "apt_3.0.4.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/b1e9d1bda2a44fef4ea8db7e78c7b89765905631"
+        }
+      ],
+      "response_sha256": "66bd97237404f7038542df9665099d03446213cfbdf4afb8770579ea2b9d9f4d",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "attr",
+      "source_version": "1:2.5.2-3",
+      "metadata_url": "https://snapshot.debian.org/mr/package/attr/1%3A2.5.2-3/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "9f7fbe109938c86fa973dae5e77f3bda24d0574c",
+          "filenames": [
+            "attr_2.5.2-3.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/9f7fbe109938c86fa973dae5e77f3bda24d0574c"
+        },
+        {
+          "archive_hash": "cd31cdd7a10abf9f6edd5a3050bed9eaf4cd4c9d",
+          "filenames": [
+            "attr_2.5.2-3.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/cd31cdd7a10abf9f6edd5a3050bed9eaf4cd4c9d"
+        },
+        {
+          "archive_hash": "dfced877779583861401389eea82dfeb88cb5d3a",
+          "filenames": [
+            "attr_2.5.2.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/dfced877779583861401389eea82dfeb88cb5d3a"
+        },
+        {
+          "archive_hash": "eee0e22675431900d88d16eab9d76c122cffb89e",
+          "filenames": [
+            "attr_2.5.2.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/eee0e22675431900d88d16eab9d76c122cffb89e"
+        }
+      ],
+      "response_sha256": "abbb42d8c272b78c7c0af470743ff082c4ee002cf05c1268a75df64ca47067e9",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "audit",
+      "source_version": "1:4.0.2-2+deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/audit/1%3A4.0.2-2%2Bdeb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "65bf7227fb8ee21bdbdf6d9493ad0ceb6a25acc4",
+          "filenames": [
+            "audit_4.0.2-2+deb13u1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/65bf7227fb8ee21bdbdf6d9493ad0ceb6a25acc4"
+        },
+        {
+          "archive_hash": "f318926afbbfa4cc8f96188d7907199116567d72",
+          "filenames": [
+            "audit_4.0.2-2+deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/f318926afbbfa4cc8f96188d7907199116567d72"
+        },
+        {
+          "archive_hash": "fcb0bdecdaa649d1e688196713a824c332f37d65",
+          "filenames": [
+            "audit_4.0.2.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/fcb0bdecdaa649d1e688196713a824c332f37d65"
+        }
+      ],
+      "response_sha256": "4b2c7488e5ea919d89be0b1bc96714dfc8520e1af1bddba52a4a57efc62516b0",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "base-files",
+      "source_version": "13.8+deb13u7",
+      "metadata_url": "https://snapshot.debian.org/mr/package/base-files/13.8%2Bdeb13u7/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "09c6e9bef6e1c0234e4cd91d2a7ac5d52f6dc8b3",
+          "filenames": [
+            "base-files_13.8+deb13u7.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/09c6e9bef6e1c0234e4cd91d2a7ac5d52f6dc8b3"
+        },
+        {
+          "archive_hash": "967e7c01534a5ffee64590239c8c22371619c1aa",
+          "filenames": [
+            "base-files_13.8+deb13u7.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/967e7c01534a5ffee64590239c8c22371619c1aa"
+        }
+      ],
+      "response_sha256": "2e8b8dfcec472f570dea7f30569c16fe663f6e5c8b91935f57949dc2460936ba",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "base-passwd",
+      "source_version": "3.6.7",
+      "metadata_url": "https://snapshot.debian.org/mr/package/base-passwd/3.6.7/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "96b8461fab82edcbd97e75db607c4c134b40e990",
+          "filenames": [
+            "base-passwd_3.6.7.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/96b8461fab82edcbd97e75db607c4c134b40e990"
+        },
+        {
+          "archive_hash": "c9a3fe0b6da25cfac124b9ace5c5882606f9235b",
+          "filenames": [
+            "base-passwd_3.6.7.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c9a3fe0b6da25cfac124b9ace5c5882606f9235b"
+        }
+      ],
+      "response_sha256": "3b3e424dc33cbede0f2d4f1835304f07e2a0a3f83689b36a64493c13ebaa7719",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "bash",
+      "source_version": "5.2.37-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/bash/5.2.37-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "a1af1bbde88b868738d336b2804dbbe72cebe648",
+          "filenames": [
+            "bash_5.2.37-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a1af1bbde88b868738d336b2804dbbe72cebe648"
+        },
+        {
+          "archive_hash": "cf4da6fb3798f10b9510ab13fc69a5a9bf75e86e",
+          "filenames": [
+            "bash_5.2.37.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/cf4da6fb3798f10b9510ab13fc69a5a9bf75e86e"
+        },
+        {
+          "archive_hash": "d32750d217c43dabc3b63b1d6431071e6cd506dc",
+          "filenames": [
+            "bash_5.2.37-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/d32750d217c43dabc3b63b1d6431071e6cd506dc"
+        }
+      ],
+      "response_sha256": "d36a7637a5426fdbb2afadde8c7c4b009fb4b7fedcfef80d478deb7f8a72abe3",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "bzip2",
+      "source_version": "1.0.8-6",
+      "metadata_url": "https://snapshot.debian.org/mr/package/bzip2/1.0.8-6/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "339a767cb2f05ec32402bae7269d98fd14413428",
+          "filenames": [
+            "bzip2_1.0.8-6.debian.tar.bz2"
+          ],
+          "download_url": "https://snapshot.debian.org/file/339a767cb2f05ec32402bae7269d98fd14413428"
+        },
+        {
+          "archive_hash": "bf7badf7e248e0ecf465d33c2f5aeec774209227",
+          "filenames": [
+            "bzip2_1.0.8.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/bf7badf7e248e0ecf465d33c2f5aeec774209227"
+        },
+        {
+          "archive_hash": "d6f4c6bc376a703658ee6a6811c4e876944c3f13",
+          "filenames": [
+            "bzip2_1.0.8-6.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/d6f4c6bc376a703658ee6a6811c4e876944c3f13"
+        }
+      ],
+      "response_sha256": "0a8dacca0e13ea1eabbfd1bacd022b1dd7b7cfe60b04dd6ac90a1b561b1f551d",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "ca-certificates",
+      "source_version": "20250419+deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/ca-certificates/20250419%2Bdeb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "44effdeab045b9b4749c3e21df2308a2ef7587ee",
+          "filenames": [
+            "ca-certificates_20250419+deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/44effdeab045b9b4749c3e21df2308a2ef7587ee"
+        },
+        {
+          "archive_hash": "9cb42f4ec253537eabfaafcd81dfdb7264810b0f",
+          "filenames": [
+            "ca-certificates_20250419+deb13u1.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/9cb42f4ec253537eabfaafcd81dfdb7264810b0f"
+        }
+      ],
+      "response_sha256": "50eec3147e1cf1111cdbdbc7f17248f03bcc7844878fa59a0711787a4f57c6f5",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "cdebconf",
+      "source_version": "0.280",
+      "metadata_url": "https://snapshot.debian.org/mr/package/cdebconf/0.280/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "94a37e191c3df033a9ae39bfbe6d7acd11c8d996",
+          "filenames": [
+            "cdebconf_0.280.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/94a37e191c3df033a9ae39bfbe6d7acd11c8d996"
+        },
+        {
+          "archive_hash": "eaddf7a38a41aa060d81a5cdf659561d1ab0a4e3",
+          "filenames": [
+            "cdebconf_0.280.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/eaddf7a38a41aa060d81a5cdf659561d1ab0a4e3"
+        }
+      ],
+      "response_sha256": "9f7465f9beaa4005eeec7e69d628e04cb0d156ffdb6fa36545cb46cb81a157f0",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "coreutils",
+      "source_version": "9.7-3",
+      "metadata_url": "https://snapshot.debian.org/mr/package/coreutils/9.7-3/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "10ba8173099a993fdb9cac8a7a3042b455ce54f5",
+          "filenames": [
+            "coreutils_9.7.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/10ba8173099a993fdb9cac8a7a3042b455ce54f5"
+        },
+        {
+          "archive_hash": "850e25c476de51e09af13540425ec42669d0a210",
+          "filenames": [
+            "coreutils_9.7-3.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/850e25c476de51e09af13540425ec42669d0a210"
+        },
+        {
+          "archive_hash": "8cab01ea1c688c66c5b76274f92f6a36d27aba71",
+          "filenames": [
+            "coreutils_9.7-3.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/8cab01ea1c688c66c5b76274f92f6a36d27aba71"
+        },
+        {
+          "archive_hash": "920791e12e7471479565a066e116a087edcc0df9",
+          "filenames": [
+            "coreutils_9.7.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/920791e12e7471479565a066e116a087edcc0df9"
+        }
+      ],
+      "response_sha256": "bc6310bf2aa61ccf41e16f1233ebc63a1842154567eb5f324dec6bbffc9a6ae9",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "dash",
+      "source_version": "0.5.12-12",
+      "metadata_url": "https://snapshot.debian.org/mr/package/dash/0.5.12-12/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "0302a1006f740bc89faf8f4cf3d8f3f5dd1cbfd2",
+          "filenames": [
+            "dash_0.5.12-12.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/0302a1006f740bc89faf8f4cf3d8f3f5dd1cbfd2"
+        },
+        {
+          "archive_hash": "6dfbaf7435adb82d03033aabb3f06783fc7cbb23",
+          "filenames": [
+            "dash_0.5.12-12.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6dfbaf7435adb82d03033aabb3f06783fc7cbb23"
+        },
+        {
+          "archive_hash": "e15444a93853f693774df003f87d9040ab600a5e",
+          "filenames": [
+            "dash_0.5.12.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e15444a93853f693774df003f87d9040ab600a5e"
+        }
+      ],
+      "response_sha256": "71c5d87676fa29492639fc969b3657854c0da97b75307a94d5b4dcf9f7588f70",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "db5.3",
+      "source_version": "5.3.28+dfsg2-9",
+      "metadata_url": "https://snapshot.debian.org/mr/package/db5.3/5.3.28%2Bdfsg2-9/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "5a9565fb65d95f3c03d77fe053950451242c133f",
+          "filenames": [
+            "db5.3_5.3.28+dfsg2-9.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/5a9565fb65d95f3c03d77fe053950451242c133f"
+        },
+        {
+          "archive_hash": "b22b47d5420774557ddbed0a50f1e2d9f100c911",
+          "filenames": [
+            "db5.3_5.3.28+dfsg2-9.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/b22b47d5420774557ddbed0a50f1e2d9f100c911"
+        },
+        {
+          "archive_hash": "c2e52e52021c4df2ebff57f1fb68e2879d65376a",
+          "filenames": [
+            "db5.3_5.3.28+dfsg2.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c2e52e52021c4df2ebff57f1fb68e2879d65376a"
+        }
+      ],
+      "response_sha256": "1b1bc98df4f9030e1615a67b46a092fe9d1a73a7ef5112240c319ffe604774c9",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "debconf",
+      "source_version": "1.5.91",
+      "metadata_url": "https://snapshot.debian.org/mr/package/debconf/1.5.91/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "0cd43ac0c9b8d69755c00876128ca1c969d35997",
+          "filenames": [
+            "debconf_1.5.91.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/0cd43ac0c9b8d69755c00876128ca1c969d35997"
+        },
+        {
+          "archive_hash": "258e67779a4053a81b60528b1dd4e25b587d2fcf",
+          "filenames": [
+            "debconf_1.5.91.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/258e67779a4053a81b60528b1dd4e25b587d2fcf"
+        }
+      ],
+      "response_sha256": "030436fe6f12c761056f3a517f5ffc97d0d27b24412bd132eb87c72c51b7a914",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "debian-archive-keyring",
+      "source_version": "2025.1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/debian-archive-keyring/2025.1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "1629ea8905ffbf6d25ce63553d086c2db6fc2835",
+          "filenames": [
+            "debian-archive-keyring_2025.1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/1629ea8905ffbf6d25ce63553d086c2db6fc2835"
+        },
+        {
+          "archive_hash": "dc99ba5c567a918dbc1f7c10c45964c95a3a9773",
+          "filenames": [
+            "debian-archive-keyring_2025.1.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/dc99ba5c567a918dbc1f7c10c45964c95a3a9773"
+        }
+      ],
+      "response_sha256": "ad4b5c6fa73d0dd598a9e277c1c90efbf150cae8ce628c3fde072f56d0943752",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "debianutils",
+      "source_version": "5.23.2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/debianutils/5.23.2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "617a03e001015cdb7651df4ddbf5b22d0f716271",
+          "filenames": [
+            "debianutils_5.23.2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/617a03e001015cdb7651df4ddbf5b22d0f716271"
+        },
+        {
+          "archive_hash": "7432fd03bb106c03e2c6e34ffc042a5f83ae7652",
+          "filenames": [
+            "debianutils_5.23.2.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7432fd03bb106c03e2c6e34ffc042a5f83ae7652"
+        },
+        {
+          "archive_hash": "cea61a30b5a1e9d9af8d3d189ad3e66b23c25cbb",
+          "filenames": [
+            "debianutils_5.23.2.git.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/cea61a30b5a1e9d9af8d3d189ad3e66b23c25cbb"
+        }
+      ],
+      "response_sha256": "e208b38f496ff1bec0f7138c7d6f1330906051f6b763238dc0b38891d61368d8",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "diffutils",
+      "source_version": "1:3.10-4",
+      "metadata_url": "https://snapshot.debian.org/mr/package/diffutils/1%3A3.10-4/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "0cb61e8a7c5802e7bf8c70c9168105d9eebec476",
+          "filenames": [
+            "diffutils_3.10-4.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/0cb61e8a7c5802e7bf8c70c9168105d9eebec476"
+        },
+        {
+          "archive_hash": "7712d36db350c347a6c44bd1483996f84ac3bc52",
+          "filenames": [
+            "diffutils_3.10.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7712d36db350c347a6c44bd1483996f84ac3bc52"
+        },
+        {
+          "archive_hash": "82f441d0158e30c292ee6039abda0168e983bd55",
+          "filenames": [
+            "diffutils_3.10-4.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/82f441d0158e30c292ee6039abda0168e983bd55"
+        },
+        {
+          "archive_hash": "c16a9cf107ad1f0f791b6d00852dc5e961c1c451",
+          "filenames": [
+            "diffutils_3.10.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c16a9cf107ad1f0f791b6d00852dc5e961c1c451"
+        }
+      ],
+      "response_sha256": "b96c670ae6a21f013ac7e643279a9f40bbe98fec3332337402c98386df88e908",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "dpkg",
+      "source_version": "1.22.22",
+      "metadata_url": "https://snapshot.debian.org/mr/package/dpkg/1.22.22/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "3f562f6937e1df756e7275a303914f0efaa3c377",
+          "filenames": [
+            "dpkg_1.22.22.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/3f562f6937e1df756e7275a303914f0efaa3c377"
+        },
+        {
+          "archive_hash": "e0dbbfa6400dc9a838176b4e046b7a57ce844c85",
+          "filenames": [
+            "dpkg_1.22.22.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e0dbbfa6400dc9a838176b4e046b7a57ce844c85"
+        }
+      ],
+      "response_sha256": "82b1c088176f37312fdd585605cf8c2ee3ebe0af79d139caefd3f6e30919276a",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "findutils",
+      "source_version": "4.10.0-3",
+      "metadata_url": "https://snapshot.debian.org/mr/package/findutils/4.10.0-3/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "7adc5849ee272795be86d66a1eda10e8f37a6bf5",
+          "filenames": [
+            "findutils_4.10.0-3.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7adc5849ee272795be86d66a1eda10e8f37a6bf5"
+        },
+        {
+          "archive_hash": "aa0646445da9aba2ab7823d7298f3a9a40a6b6ad",
+          "filenames": [
+            "findutils_4.10.0.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/aa0646445da9aba2ab7823d7298f3a9a40a6b6ad"
+        },
+        {
+          "archive_hash": "c2274f0252eda9175f71c9233e9fef87be421678",
+          "filenames": [
+            "findutils_4.10.0-3.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c2274f0252eda9175f71c9233e9fef87be421678"
+        },
+        {
+          "archive_hash": "f0dfd4608b3c2215868b3f0ac9a32ea97151db2e",
+          "filenames": [
+            "findutils_4.10.0.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/f0dfd4608b3c2215868b3f0ac9a32ea97151db2e"
+        }
+      ],
+      "response_sha256": "175ee54b59e26a322dbe65d79c4eb35537ae73dddbc65509aa0e107c60bf4135",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "gcc-14",
+      "source_version": "14.2.0-19",
+      "metadata_url": "https://snapshot.debian.org/mr/package/gcc-14/14.2.0-19/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "065b6e84c53e405389c312739057e1a42e41b44c",
+          "filenames": [
+            "gcc-14_14.2.0-19.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/065b6e84c53e405389c312739057e1a42e41b44c"
+        },
+        {
+          "archive_hash": "40f4fae7a993865facd67321c28b95ef19aa7ab1",
+          "filenames": [
+            "gcc-14_14.2.0.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/40f4fae7a993865facd67321c28b95ef19aa7ab1"
+        },
+        {
+          "archive_hash": "47c1fc8b2b6a5643058a6d903ba5734cae7c03b7",
+          "filenames": [
+            "gcc-14_14.2.0-19.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/47c1fc8b2b6a5643058a6d903ba5734cae7c03b7"
+        }
+      ],
+      "response_sha256": "6776bd17132528f7e86c5ff5c0e3fe996434c9807eff9fb5eb82a3fe783c6a9c",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "gdbm",
+      "source_version": "1.24-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/gdbm/1.24-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "7bd455f28c9e4afacc042e0c712aac1b2391fef2",
+          "filenames": [
+            "gdbm_1.24.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7bd455f28c9e4afacc042e0c712aac1b2391fef2"
+        },
+        {
+          "archive_hash": "8440bafd4abb8dc198e928dfd927e1defa2daa61",
+          "filenames": [
+            "gdbm_1.24.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/8440bafd4abb8dc198e928dfd927e1defa2daa61"
+        },
+        {
+          "archive_hash": "90c37917d703605e2a6846ab36c60702ba276ebc",
+          "filenames": [
+            "gdbm_1.24-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/90c37917d703605e2a6846ab36c60702ba276ebc"
+        },
+        {
+          "archive_hash": "e30ff28c6344b69a69e3cab9d6e5e9957d65b1ae",
+          "filenames": [
+            "gdbm_1.24-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e30ff28c6344b69a69e3cab9d6e5e9957d65b1ae"
+        }
+      ],
+      "response_sha256": "88c09f188fe7f6f53f6c1fc52fc968eeb31dde952a806a8eb6e70d08bcd68e6b",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "glibc",
+      "source_version": "2.41-12+deb13u4",
+      "metadata_url": "https://snapshot.debian.org/mr/package/glibc/2.41-12%2Bdeb13u4/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "57751ec678751a3cf5bf3badb54f6ab6b9760eea",
+          "filenames": [
+            "glibc_2.41-12+deb13u4.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/57751ec678751a3cf5bf3badb54f6ab6b9760eea"
+        },
+        {
+          "archive_hash": "ecf54de179ba3fb468949af843c8270979e53cc8",
+          "filenames": [
+            "glibc_2.41.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/ecf54de179ba3fb468949af843c8270979e53cc8"
+        },
+        {
+          "archive_hash": "f291d4082eef7e094241a1a87585f275cf336149",
+          "filenames": [
+            "glibc_2.41-12+deb13u4.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/f291d4082eef7e094241a1a87585f275cf336149"
+        }
+      ],
+      "response_sha256": "c71b1518ce9140f5f7fc760f062d312d47ed6477ff72acafa8ca0f43a6d75aa5",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "gmp",
+      "source_version": "2:6.3.0+dfsg-3",
+      "metadata_url": "https://snapshot.debian.org/mr/package/gmp/2%3A6.3.0%2Bdfsg-3/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "72323f8cf07aa5d338aff92ef42eea622569ed2c",
+          "filenames": [
+            "gmp_6.3.0+dfsg.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/72323f8cf07aa5d338aff92ef42eea622569ed2c"
+        },
+        {
+          "archive_hash": "89d865c92f775ca7c7affc74388c204365268ac2",
+          "filenames": [
+            "gmp_6.3.0+dfsg-3.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/89d865c92f775ca7c7affc74388c204365268ac2"
+        },
+        {
+          "archive_hash": "917f804f224e3b64179f8672905a6517cdc38e4d",
+          "filenames": [
+            "gmp_6.3.0+dfsg-3.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/917f804f224e3b64179f8672905a6517cdc38e4d"
+        }
+      ],
+      "response_sha256": "960b1e5e1f29176b756a788f8172401c3688f3bcf536ee01a54b706b5f1b6fa9",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "grep",
+      "source_version": "3.11-4",
+      "metadata_url": "https://snapshot.debian.org/mr/package/grep/3.11-4/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "11e1b405ff336ae264c25f1ee8aed46031f91e11",
+          "filenames": [
+            "grep_3.11-4.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/11e1b405ff336ae264c25f1ee8aed46031f91e11"
+        },
+        {
+          "archive_hash": "3686e9c246f03108dad1379f3e1d666fbd065d91",
+          "filenames": [
+            "grep_3.11-4.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/3686e9c246f03108dad1379f3e1d666fbd065d91"
+        },
+        {
+          "archive_hash": "55d07b1247899b99e5b6cb956b0720491c235f32",
+          "filenames": [
+            "grep_3.11.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/55d07b1247899b99e5b6cb956b0720491c235f32"
+        },
+        {
+          "archive_hash": "955146a0a4887eca33606e391481bbef37055b86",
+          "filenames": [
+            "grep_3.11.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/955146a0a4887eca33606e391481bbef37055b86"
+        }
+      ],
+      "response_sha256": "2f731d7d7597062f113623b2a0dd0f05491a951d7ff19349265578beff830444",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "gzip",
+      "source_version": "1.13-1+deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/gzip/1.13-1%2Bdeb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "8a722d74425395decd1588fb5b79a2ca97d5e549",
+          "filenames": [
+            "gzip_1.13-1+deb13u1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/8a722d74425395decd1588fb5b79a2ca97d5e549"
+        },
+        {
+          "archive_hash": "a793e107a54769576adc16703f97c39ee7afdd4e",
+          "filenames": [
+            "gzip_1.13.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a793e107a54769576adc16703f97c39ee7afdd4e"
+        },
+        {
+          "archive_hash": "da29a1d6cbffd22cf19ba0acb51355aedae2c985",
+          "filenames": [
+            "gzip_1.13-1+deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/da29a1d6cbffd22cf19ba0acb51355aedae2c985"
+        }
+      ],
+      "response_sha256": "951c3b6774ad3817c905bf2805e878ed41bbd56699d1b5677fe0be9d95cae133",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "hostname",
+      "source_version": "3.25",
+      "metadata_url": "https://snapshot.debian.org/mr/package/hostname/3.25/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "5c3ce185949d8440dda78a4639819802480c693d",
+          "filenames": [
+            "hostname_3.25.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/5c3ce185949d8440dda78a4639819802480c693d"
+        },
+        {
+          "archive_hash": "bdc52533af77ed664f9f91ecb72e786e4ff90251",
+          "filenames": [
+            "hostname_3.25.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/bdc52533af77ed664f9f91ecb72e786e4ff90251"
+        }
+      ],
+      "response_sha256": "7ce7aefb43fed9d07498d8d6f55619c5758702a13ff884eaa77d797d50acfb31",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "init-system-helpers",
+      "source_version": "1.69~deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/init-system-helpers/1.69~deb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "a9f896dadb2cb3ac8fb63ceaf22a7908f3611d60",
+          "filenames": [
+            "init-system-helpers_1.69~deb13u1.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a9f896dadb2cb3ac8fb63ceaf22a7908f3611d60"
+        },
+        {
+          "archive_hash": "b79c1fca08ca8c538a5967b46f9af5fd767308ae",
+          "filenames": [
+            "init-system-helpers_1.69~deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/b79c1fca08ca8c538a5967b46f9af5fd767308ae"
+        }
+      ],
+      "response_sha256": "d4054355533ae5c6021901d0d1fb4e3fff79e1b5d16bef37debe808345b4851e",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libbsd",
+      "source_version": "0.12.2-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libbsd/0.12.2-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "a3e0557ef167fd83e16803225c4de6abd69c26bf",
+          "filenames": [
+            "libbsd_0.12.2-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a3e0557ef167fd83e16803225c4de6abd69c26bf"
+        },
+        {
+          "archive_hash": "c60b41226e738fc9872fc8a633fd2f501465f954",
+          "filenames": [
+            "libbsd_0.12.2-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c60b41226e738fc9872fc8a633fd2f501465f954"
+        },
+        {
+          "archive_hash": "c8f49920dec71e8e72f2b19f6c209b440a367d3a",
+          "filenames": [
+            "libbsd_0.12.2.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c8f49920dec71e8e72f2b19f6c209b440a367d3a"
+        },
+        {
+          "archive_hash": "e234fc7862bd78065ebf5222f7dcc54ae6b33786",
+          "filenames": [
+            "libbsd_0.12.2.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e234fc7862bd78065ebf5222f7dcc54ae6b33786"
+        }
+      ],
+      "response_sha256": "8eaa465a2d62a450d2423e0d4640ae5c038c1a4f8b22e81253caef69b9338548",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libcap-ng",
+      "source_version": "0.8.5-4",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libcap-ng/0.8.5-4/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "37693cccf2a13576c7b642a19f83db298fd1979d",
+          "filenames": [
+            "libcap-ng_0.8.5.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/37693cccf2a13576c7b642a19f83db298fd1979d"
+        },
+        {
+          "archive_hash": "77af6afc188df68af65da122de5f56a8533f906a",
+          "filenames": [
+            "libcap-ng_0.8.5-4.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/77af6afc188df68af65da122de5f56a8533f906a"
+        },
+        {
+          "archive_hash": "9b8a214e343e0cad71743b2e4e8ce4500c79554f",
+          "filenames": [
+            "libcap-ng_0.8.5-4.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/9b8a214e343e0cad71743b2e4e8ce4500c79554f"
+        }
+      ],
+      "response_sha256": "bab5786d4223baaf226d6bcc94a68d598f9ce20d43ba3e66ba482930b1983a29",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libcap2",
+      "source_version": "1:2.75-10+deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libcap2/1%3A2.75-10%2Bdeb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "1551cef1dd86c56a41c6e5793a79d7a7a9c648fb",
+          "filenames": [
+            "libcap2_2.75.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/1551cef1dd86c56a41c6e5793a79d7a7a9c648fb"
+        },
+        {
+          "archive_hash": "6295bbcaf6a5ffad653da306d98370d1e8966ecb",
+          "filenames": [
+            "libcap2_2.75-10+deb13u1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6295bbcaf6a5ffad653da306d98370d1e8966ecb"
+        },
+        {
+          "archive_hash": "c8c3bd695ab0cac34ea0ac0c395fa0777dec1105",
+          "filenames": [
+            "libcap2_2.75-10+deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c8c3bd695ab0cac34ea0ac0c395fa0777dec1105"
+        },
+        {
+          "archive_hash": "fe47ee3715175c88a5261a6f6275ea6eddf426dd",
+          "filenames": [
+            "libcap2_2.75.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/fe47ee3715175c88a5261a6f6275ea6eddf426dd"
+        }
+      ],
+      "response_sha256": "c707a45f7f172e0085a93a581969ac216ca44af29bd947ed59b52e35154045be",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libffi",
+      "source_version": "3.4.8-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libffi/3.4.8-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "54456977d926d71d84081ef0aa9c8953179de8a9",
+          "filenames": [
+            "libffi_3.4.8-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/54456977d926d71d84081ef0aa9c8953179de8a9"
+        },
+        {
+          "archive_hash": "5aaeb77d856a2178b1b6d453f5389da67ab77e93",
+          "filenames": [
+            "libffi_3.4.8.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/5aaeb77d856a2178b1b6d453f5389da67ab77e93"
+        },
+        {
+          "archive_hash": "d5dfb5128d4b50eb0f00e306d46cea06ab299bdc",
+          "filenames": [
+            "libffi_3.4.8-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/d5dfb5128d4b50eb0f00e306d46cea06ab299bdc"
+        }
+      ],
+      "response_sha256": "002529280cfa1e2d70136cb179810a1b3bbd565a271d53d84c4e7089a1462ef0",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libmd",
+      "source_version": "1.1.0-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libmd/1.1.0-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "1240d4d6fa5945654e74f7e4e7084c79b57f3171",
+          "filenames": [
+            "libmd_1.1.0-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/1240d4d6fa5945654e74f7e4e7084c79b57f3171"
+        },
+        {
+          "archive_hash": "36302180a69e21afb53f5e30c1c2df3d75db61a9",
+          "filenames": [
+            "libmd_1.1.0.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/36302180a69e21afb53f5e30c1c2df3d75db61a9"
+        },
+        {
+          "archive_hash": "7073624fcfe38f68b4faddd51c3af703883946a2",
+          "filenames": [
+            "libmd_1.1.0-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7073624fcfe38f68b4faddd51c3af703883946a2"
+        },
+        {
+          "archive_hash": "72718d5ffad112b702ba84fd40900486f8179642",
+          "filenames": [
+            "libmd_1.1.0.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/72718d5ffad112b702ba84fd40900486f8179642"
+        }
+      ],
+      "response_sha256": "9433e9f3af13031be71326909a3987404ce970a4c518aa1eb4e45984cd8fe631",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libseccomp",
+      "source_version": "2.6.0-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libseccomp/2.6.0-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "2e7b2ad26b39ade9ee22652047d2c2c40a04991b",
+          "filenames": [
+            "libseccomp_2.6.0-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/2e7b2ad26b39ade9ee22652047d2c2c40a04991b"
+        },
+        {
+          "archive_hash": "2eb0222d379756bd5f0a52c0488a20e3311bbf00",
+          "filenames": [
+            "libseccomp_2.6.0.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/2eb0222d379756bd5f0a52c0488a20e3311bbf00"
+        },
+        {
+          "archive_hash": "6cfdde70eba246af6ae8fc25814318164e80f72f",
+          "filenames": [
+            "libseccomp_2.6.0-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6cfdde70eba246af6ae8fc25814318164e80f72f"
+        },
+        {
+          "archive_hash": "a3a445eac376025b8b55998ac7c9ceb92db9a0d3",
+          "filenames": [
+            "libseccomp_2.6.0.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a3a445eac376025b8b55998ac7c9ceb92db9a0d3"
+        }
+      ],
+      "response_sha256": "4c057a35fd2be833cf0ab76c238fc433b42dfccc6eeb48b61c995fd715b11995",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libselinux",
+      "source_version": "3.8.1-1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libselinux/3.8.1-1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "5999a5d34d86dbf2379f1a41abe8cb9706721d8d",
+          "filenames": [
+            "libselinux_3.8.1-1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/5999a5d34d86dbf2379f1a41abe8cb9706721d8d"
+        },
+        {
+          "archive_hash": "6af7920fefad36d817bb5f4e39507de9a08668dd",
+          "filenames": [
+            "libselinux_3.8.1-1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6af7920fefad36d817bb5f4e39507de9a08668dd"
+        },
+        {
+          "archive_hash": "e039453ee0b5ebb980ddf082a2b1024171913834",
+          "filenames": [
+            "libselinux_3.8.1.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e039453ee0b5ebb980ddf082a2b1024171913834"
+        },
+        {
+          "archive_hash": "f43f4b604b59642e23e41713fb7ba465094f5fd3",
+          "filenames": [
+            "libselinux_3.8.1.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/f43f4b604b59642e23e41713fb7ba465094f5fd3"
+        }
+      ],
+      "response_sha256": "02ae8a3f802ecc97f8d547828d4ecd6d8679787ec1063377785c7b2c83ea6823",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libsemanage",
+      "source_version": "3.8.1-1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libsemanage/3.8.1-1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "13e857e719133b658b5ce7870e2fd8629364ce9e",
+          "filenames": [
+            "libsemanage_3.8.1.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/13e857e719133b658b5ce7870e2fd8629364ce9e"
+        },
+        {
+          "archive_hash": "6cd27679ad83becede4ac4d92beea54dabbe695a",
+          "filenames": [
+            "libsemanage_3.8.1.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6cd27679ad83becede4ac4d92beea54dabbe695a"
+        },
+        {
+          "archive_hash": "74bd19c38e0821c833f2c3b70f0dd14e5dad7b20",
+          "filenames": [
+            "libsemanage_3.8.1-1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/74bd19c38e0821c833f2c3b70f0dd14e5dad7b20"
+        },
+        {
+          "archive_hash": "b3faa24ae0a937771fa9338e66650cacc22e2a53",
+          "filenames": [
+            "libsemanage_3.8.1-1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/b3faa24ae0a937771fa9338e66650cacc22e2a53"
+        }
+      ],
+      "response_sha256": "278ad32ae1d263c3e697d9024a62082b46ed18334595add9bb44c75eb774442d",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libsepol",
+      "source_version": "3.8.1-1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libsepol/3.8.1-1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "6ef55c7f475df3fca85be45bd6570e539d8fa255",
+          "filenames": [
+            "libsepol_3.8.1.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6ef55c7f475df3fca85be45bd6570e539d8fa255"
+        },
+        {
+          "archive_hash": "7ae668832ae5456c363bda01cc2698c5d142102f",
+          "filenames": [
+            "libsepol_3.8.1.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7ae668832ae5456c363bda01cc2698c5d142102f"
+        },
+        {
+          "archive_hash": "7ba9eb7910f59be4932f4d0b1a0bd8d35f0aaa46",
+          "filenames": [
+            "libsepol_3.8.1-1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7ba9eb7910f59be4932f4d0b1a0bd8d35f0aaa46"
+        },
+        {
+          "archive_hash": "fc4625ed3b1317ca6ced73b6a64a9438fa7946f5",
+          "filenames": [
+            "libsepol_3.8.1-1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/fc4625ed3b1317ca6ced73b6a64a9438fa7946f5"
+        }
+      ],
+      "response_sha256": "53f261e2e02b64ec53e5f04533a06129694d35034aa90f3ee0218a5ee8e5f043",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libxcrypt",
+      "source_version": "1:4.4.38-1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libxcrypt/1%3A4.4.38-1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "1ddb65a7d360d026586ee83b35430b0d1da39b34",
+          "filenames": [
+            "libxcrypt_4.4.38.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/1ddb65a7d360d026586ee83b35430b0d1da39b34"
+        },
+        {
+          "archive_hash": "554bbfe851512b6f83b8035d8608591d8311d1cf",
+          "filenames": [
+            "libxcrypt_4.4.38-1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/554bbfe851512b6f83b8035d8608591d8311d1cf"
+        },
+        {
+          "archive_hash": "a153f83a63de70924cdd8c04d06f6e3edef57505",
+          "filenames": [
+            "libxcrypt_4.4.38-1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a153f83a63de70924cdd8c04d06f6e3edef57505"
+        }
+      ],
+      "response_sha256": "fa64d8db00f0a540a31fb1d061239a0a61ca4735e6421d97f32bad3c4a4be1ef",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "libzstd",
+      "source_version": "1.5.7+dfsg-1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/libzstd/1.5.7%2Bdfsg-1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "232037627d9d8bd80033e4316bdb62f737c9968f",
+          "filenames": [
+            "libzstd_1.5.7+dfsg.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/232037627d9d8bd80033e4316bdb62f737c9968f"
+        },
+        {
+          "archive_hash": "5882e87bb6e8f39c83044b4aefa3b819b1310e67",
+          "filenames": [
+            "libzstd_1.5.7+dfsg-1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/5882e87bb6e8f39c83044b4aefa3b819b1310e67"
+        },
+        {
+          "archive_hash": "899c78a644062eefb4cb056a23e22c5aed8cd4f4",
+          "filenames": [
+            "libzstd_1.5.7+dfsg-1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/899c78a644062eefb4cb056a23e22c5aed8cd4f4"
+        }
+      ],
+      "response_sha256": "0fd9f4dfc0e49555f55405bd0c06404707220471328cb3948f8e68bca9cfbbcc",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "lz4",
+      "source_version": "1.10.0-4",
+      "metadata_url": "https://snapshot.debian.org/mr/package/lz4/1.10.0-4/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "1a12361295cb206d28afa6461cfe1e2466bfd1e8",
+          "filenames": [
+            "lz4_1.10.0-4.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/1a12361295cb206d28afa6461cfe1e2466bfd1e8"
+        },
+        {
+          "archive_hash": "6d870247eeda54129ef9a6b7a81d7f8d5377ff31",
+          "filenames": [
+            "lz4_1.10.0-4.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6d870247eeda54129ef9a6b7a81d7f8d5377ff31"
+        },
+        {
+          "archive_hash": "e6a01c6d457365f9e26bc440394daab80ab0aff0",
+          "filenames": [
+            "lz4_1.10.0.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e6a01c6d457365f9e26bc440394daab80ab0aff0"
+        }
+      ],
+      "response_sha256": "0cfe339625551284bf081e3c414dec6e79556d5e5b0e1ecca7c1f22996eb05b6",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "mawk",
+      "source_version": "1.3.4.20250131-1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/mawk/1.3.4.20250131-1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "6ce8be9766f59cec41c4463ea632649eed5676fc",
+          "filenames": [
+            "mawk_1.3.4.20250131-1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6ce8be9766f59cec41c4463ea632649eed5676fc"
+        },
+        {
+          "archive_hash": "77ccc0eef274106391fe509ab0adfcfcc745a676",
+          "filenames": [
+            "mawk_1.3.4.20250131.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/77ccc0eef274106391fe509ab0adfcfcc745a676"
+        },
+        {
+          "archive_hash": "8f63fbdec6d94845289d707e25efdb74f0a1ac8e",
+          "filenames": [
+            "mawk_1.3.4.20250131-1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/8f63fbdec6d94845289d707e25efdb74f0a1ac8e"
+        },
+        {
+          "archive_hash": "cc9d8dfb14c35a4d06e4ef3cf694d8e960e266e3",
+          "filenames": [
+            "mawk_1.3.4.20250131.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/cc9d8dfb14c35a4d06e4ef3cf694d8e960e266e3"
+        }
+      ],
+      "response_sha256": "1286bbeef788b31245c68f7c864798c23e1ae424274dfefca712fec3872775bb",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "ncurses",
+      "source_version": "6.5+20250216-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/ncurses/6.5%2B20250216-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "025a3164026bef20a1872b0cc9107236d5738a4a",
+          "filenames": [
+            "ncurses_6.5+20250216-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/025a3164026bef20a1872b0cc9107236d5738a4a"
+        },
+        {
+          "archive_hash": "69f4cedccc8fe157ec94ea231017d65e37cde091",
+          "filenames": [
+            "ncurses_6.5+20250216-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/69f4cedccc8fe157ec94ea231017d65e37cde091"
+        },
+        {
+          "archive_hash": "df154cc6de3378e3705f4db1ce663d38a9c765d9",
+          "filenames": [
+            "ncurses_6.5+20250216.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/df154cc6de3378e3705f4db1ce663d38a9c765d9"
+        },
+        {
+          "archive_hash": "e9a1792b02cd603c5a094dadc5046d5440723c4b",
+          "filenames": [
+            "ncurses_6.5+20250216.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e9a1792b02cd603c5a094dadc5046d5440723c4b"
+        }
+      ],
+      "response_sha256": "a8f66e97eceea2adbf88ea76e0dcbab3ce6b3cb949d72ea0a16c7744fc55996c",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "netbase",
+      "source_version": "6.5",
+      "metadata_url": "https://snapshot.debian.org/mr/package/netbase/6.5/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "612d7dca9318a34aaaa70aaa140775d61aec9f82",
+          "filenames": [
+            "netbase_6.5.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/612d7dca9318a34aaaa70aaa140775d61aec9f82"
+        },
+        {
+          "archive_hash": "9fbe719ac17e35471b0080d3e062caaf7c9eec7a",
+          "filenames": [
+            "netbase_6.5.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/9fbe719ac17e35471b0080d3e062caaf7c9eec7a"
+        }
+      ],
+      "response_sha256": "057e9f94f650f96e83c58c9026848ce414aaa0554e4d331892c497a3eeab5a97",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "nettle",
+      "source_version": "3.10.1-1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/nettle/3.10.1-1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "7b2881587b42d0748de55a39491c14f96adde821",
+          "filenames": [
+            "nettle_3.10.1.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7b2881587b42d0748de55a39491c14f96adde821"
+        },
+        {
+          "archive_hash": "9f8922b81b23705fcacf6c8f5dcd6727523250b2",
+          "filenames": [
+            "nettle_3.10.1-1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/9f8922b81b23705fcacf6c8f5dcd6727523250b2"
+        },
+        {
+          "archive_hash": "a893d45b20ec91e65f1a8645e50619e788e277b7",
+          "filenames": [
+            "nettle_3.10.1-1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a893d45b20ec91e65f1a8645e50619e788e277b7"
+        }
+      ],
+      "response_sha256": "3c841eb78dd5ba08ca153943fce042f6e5ebd82c13480b3177653bdd740abbda",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "openssl",
+      "source_version": "3.5.7-1~deb13u3",
+      "metadata_url": "https://snapshot.debian.org/mr/package/openssl/3.5.7-1~deb13u3/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "11a6b388b1ce45f8c60021ed66f8772f7c963c62",
+          "filenames": [
+            "openssl_3.5.7-1~deb13u3.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/11a6b388b1ce45f8c60021ed66f8772f7c963c62"
+        },
+        {
+          "archive_hash": "53d331880fbde8e6fe25870d5325a61201f6264d",
+          "filenames": [
+            "openssl_3.5.7.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/53d331880fbde8e6fe25870d5325a61201f6264d"
+        },
+        {
+          "archive_hash": "9408998095f984b36591732286ef1df1ba7ce492",
+          "filenames": [
+            "openssl_3.5.7.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/9408998095f984b36591732286ef1df1ba7ce492"
+        },
+        {
+          "archive_hash": "db56cd5070f847d98b8fec3dde05ce8ee276ba64",
+          "filenames": [
+            "openssl_3.5.7-1~deb13u3.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/db56cd5070f847d98b8fec3dde05ce8ee276ba64"
+        }
+      ],
+      "response_sha256": "a7e737989c5e8a4a4d1a504ef57694a5300b08beae0eff94af91f1e1900f4a31",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "pam",
+      "source_version": "1.7.0-5",
+      "metadata_url": "https://snapshot.debian.org/mr/package/pam/1.7.0-5/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "0cc8ae9ba7a17610041e702b70eaba8765f93ced",
+          "filenames": [
+            "pam_1.7.0.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/0cc8ae9ba7a17610041e702b70eaba8765f93ced"
+        },
+        {
+          "archive_hash": "935f3a737f834ac94a6600e4e3619de47e0cfa6a",
+          "filenames": [
+            "pam_1.7.0.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/935f3a737f834ac94a6600e4e3619de47e0cfa6a"
+        },
+        {
+          "archive_hash": "dc44d975a3cee93b2e116db4682b90abc8a11f31",
+          "filenames": [
+            "pam_1.7.0-5.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/dc44d975a3cee93b2e116db4682b90abc8a11f31"
+        },
+        {
+          "archive_hash": "e27bfdcceb1294670f95467e4ce4e2455ce841c7",
+          "filenames": [
+            "pam_1.7.0-5.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e27bfdcceb1294670f95467e4ce4e2455ce841c7"
+        }
+      ],
+      "response_sha256": "b3735643c786d5695e1299d70a268ed669e02c0c5bac3b623eb8e411556f1eb1",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "pcre2",
+      "source_version": "10.46-1~deb13u3",
+      "metadata_url": "https://snapshot.debian.org/mr/package/pcre2/10.46-1~deb13u3/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "205a17397d764e25a8b4e86af9d70263e74eff66",
+          "filenames": [
+            "pcre2_10.46-1~deb13u3.diff.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/205a17397d764e25a8b4e86af9d70263e74eff66"
+        },
+        {
+          "archive_hash": "6858f0eb287c8285f53a038c8a95dc43ba51c653",
+          "filenames": [
+            "pcre2_10.46.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6858f0eb287c8285f53a038c8a95dc43ba51c653"
+        },
+        {
+          "archive_hash": "e5fb135d6cf0465aa05ebdd5b5e72c3eb700a52b",
+          "filenames": [
+            "pcre2_10.46-1~deb13u3.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e5fb135d6cf0465aa05ebdd5b5e72c3eb700a52b"
+        }
+      ],
+      "response_sha256": "a6d50bbc05679239ebb30320e87c3508a4c4930331a1becb65d4a501823f34c4",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "perl",
+      "source_version": "5.40.1-6+deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/perl/5.40.1-6%2Bdeb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "1c181a089b69ccda8f7adce847dd5d8984e247a7",
+          "filenames": [
+            "perl_5.40.1-6+deb13u1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/1c181a089b69ccda8f7adce847dd5d8984e247a7"
+        },
+        {
+          "archive_hash": "4ffe5246c791df884363aed05ba81ba41cb02084",
+          "filenames": [
+            "perl_5.40.1.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/4ffe5246c791df884363aed05ba81ba41cb02084"
+        },
+        {
+          "archive_hash": "735f1a33e381a4037b22f895726d2ffce281b39a",
+          "filenames": [
+            "perl_5.40.1-6+deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/735f1a33e381a4037b22f895726d2ffce281b39a"
+        },
+        {
+          "archive_hash": "82d1edc45031c917619d2c412c6d5c34a50fde0a",
+          "filenames": [
+            "perl_5.40.1.orig-regen-configure.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/82d1edc45031c917619d2c412c6d5c34a50fde0a"
+        }
+      ],
+      "response_sha256": "a8e62cb3aef03613a094963ed4774030809231254d8cd48c882d10e8e5c98e25",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "readline",
+      "source_version": "8.2-6",
+      "metadata_url": "https://snapshot.debian.org/mr/package/readline/8.2-6/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "11fada837fc736ca00a95e3a91d85491bec07c99",
+          "filenames": [
+            "readline_8.2-6.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/11fada837fc736ca00a95e3a91d85491bec07c99"
+        },
+        {
+          "archive_hash": "1a8c9b290d6c20c6c6ef27e41136720b4ba59ef4",
+          "filenames": [
+            "readline_8.2-6.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/1a8c9b290d6c20c6c6ef27e41136720b4ba59ef4"
+        },
+        {
+          "archive_hash": "97ad98be243a857b639c0f3da2fe7d81c6d1d36e",
+          "filenames": [
+            "readline_8.2.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/97ad98be243a857b639c0f3da2fe7d81c6d1d36e"
+        }
+      ],
+      "response_sha256": "adab297ee34dadc2da9301fe228e816bf72d1959a81d167e0155af314b7f3060",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "rust-sequoia-sqv",
+      "source_version": "1.3.0-3",
+      "metadata_url": "https://snapshot.debian.org/mr/package/rust-sequoia-sqv/1.3.0-3/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "2fa9c040526922b732991ab5e752c7f4b32c2006",
+          "filenames": [
+            "rust-sequoia-sqv_1.3.0-3.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/2fa9c040526922b732991ab5e752c7f4b32c2006"
+        },
+        {
+          "archive_hash": "9178a31edda5e16a872c6c26593d3f0092473154",
+          "filenames": [
+            "rust-sequoia-sqv_1.3.0.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/9178a31edda5e16a872c6c26593d3f0092473154"
+        },
+        {
+          "archive_hash": "b087e30e5a26d8e07eec12b6a3f921b0e0d4bad9",
+          "filenames": [
+            "rust-sequoia-sqv_1.3.0-3.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/b087e30e5a26d8e07eec12b6a3f921b0e0d4bad9"
+        }
+      ],
+      "response_sha256": "fc0e048c1fdb5a6570ec42f2656c094ab00fa9ec97056cc19fd86e1460c21a2d",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "sed",
+      "source_version": "4.9-2+deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/sed/4.9-2%2Bdeb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "8ded1b543f1f558cbd5d7b713602f6a8ee84bde4",
+          "filenames": [
+            "sed_4.9.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/8ded1b543f1f558cbd5d7b713602f6a8ee84bde4"
+        },
+        {
+          "archive_hash": "a20e0007bcf83fd3d4af77f6dfc40067dfb620b9",
+          "filenames": [
+            "sed_4.9-2+deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a20e0007bcf83fd3d4af77f6dfc40067dfb620b9"
+        },
+        {
+          "archive_hash": "c06297931461cd71d87fbf5115980a5a2722d5c7",
+          "filenames": [
+            "sed_4.9-2+deb13u1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c06297931461cd71d87fbf5115980a5a2722d5c7"
+        }
+      ],
+      "response_sha256": "3ee12af120396a0251def707736c9b6d3e0a9b218dc215aee2d08441ac706d43",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "shadow",
+      "source_version": "1:4.17.4-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/shadow/1%3A4.17.4-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "6472ed66405924de1f564d0a18f01f12e5ce44d0",
+          "filenames": [
+            "shadow_4.17.4.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6472ed66405924de1f564d0a18f01f12e5ce44d0"
+        },
+        {
+          "archive_hash": "7bd20c7d3f803fa040e0778ff8fb01423b61fbdb",
+          "filenames": [
+            "shadow_4.17.4.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/7bd20c7d3f803fa040e0778ff8fb01423b61fbdb"
+        },
+        {
+          "archive_hash": "995c806c27f295af2fc46c9b7b565ada9b6ce9e9",
+          "filenames": [
+            "shadow_4.17.4-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/995c806c27f295af2fc46c9b7b565ada9b6ce9e9"
+        },
+        {
+          "archive_hash": "e4d18b937f954167778fbeb365b5661658a97780",
+          "filenames": [
+            "shadow_4.17.4-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e4d18b937f954167778fbeb365b5661658a97780"
+        }
+      ],
+      "response_sha256": "217e6cff34e019d9ae486cb31590f9b31ebe0f5a4d274d462a912885adba19f3",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "sqlite3",
+      "source_version": "3.46.1-7+deb13u2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/sqlite3/3.46.1-7%2Bdeb13u2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "0a1dee600409dded148a8595d8f8b7b7c6a3c2a9",
+          "filenames": [
+            "sqlite3_3.46.1.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/0a1dee600409dded148a8595d8f8b7b7c6a3c2a9"
+        },
+        {
+          "archive_hash": "17c0f982c06df44a531d8ef3aef8b226b65cf6cd",
+          "filenames": [
+            "sqlite3_3.46.1.orig-www.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/17c0f982c06df44a531d8ef3aef8b226b65cf6cd"
+        },
+        {
+          "archive_hash": "9df0075462130032e1641d6646c01e691dbe0a40",
+          "filenames": [
+            "sqlite3_3.46.1-7+deb13u2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/9df0075462130032e1641d6646c01e691dbe0a40"
+        },
+        {
+          "archive_hash": "e9d9d4e7b5c82a96d3f233e46eb23a35376700eb",
+          "filenames": [
+            "sqlite3_3.46.1-7+deb13u2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/e9d9d4e7b5c82a96d3f233e46eb23a35376700eb"
+        }
+      ],
+      "response_sha256": "81bfae54d8c47c5addddc2d59e47cee8b3280fd1fa54030a1a170a7e4dbb493b",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "systemd",
+      "source_version": "257.13-1~deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/systemd/257.13-1~deb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "6f9f1a95623f849371303ee6fd11b95c2b7a2493",
+          "filenames": [
+            "systemd_257.13-1~deb13u1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6f9f1a95623f849371303ee6fd11b95c2b7a2493"
+        },
+        {
+          "archive_hash": "a30ac2421a76ec05eeb4627e19d94f653279dff0",
+          "filenames": [
+            "systemd_257.13.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a30ac2421a76ec05eeb4627e19d94f653279dff0"
+        },
+        {
+          "archive_hash": "fc07f2628e44c0ddbcc964768730cab7b094d627",
+          "filenames": [
+            "systemd_257.13-1~deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/fc07f2628e44c0ddbcc964768730cab7b094d627"
+        }
+      ],
+      "response_sha256": "d139ccadef84f015c71f5e201ec40684bee920377056a5bc98c4b2e2eda33a08",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "sysvinit",
+      "source_version": "3.14-4",
+      "metadata_url": "https://snapshot.debian.org/mr/package/sysvinit/3.14-4/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "03d7606ab74829d04a9db953e2151c15b4391ca4",
+          "filenames": [
+            "sysvinit_3.14-4.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/03d7606ab74829d04a9db953e2151c15b4391ca4"
+        },
+        {
+          "archive_hash": "23f55970b5e4fbd904934845950713a43d76ba07",
+          "filenames": [
+            "sysvinit_3.14.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/23f55970b5e4fbd904934845950713a43d76ba07"
+        },
+        {
+          "archive_hash": "f8c0e7ebbc91f5312e19f9d97bd4747d007c6b24",
+          "filenames": [
+            "sysvinit_3.14-4.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/f8c0e7ebbc91f5312e19f9d97bd4747d007c6b24"
+        }
+      ],
+      "response_sha256": "d85db187cf536b957ccea3f9a9df9b47700862e40cbd58315e7f99ad741b45a6",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "tar",
+      "source_version": "1.35+dfsg-3.1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/tar/1.35%2Bdfsg-3.1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "3741fabff56ede7bf8448ef7f5069b25ca36b761",
+          "filenames": [
+            "tar_1.35+dfsg-3.1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/3741fabff56ede7bf8448ef7f5069b25ca36b761"
+        },
+        {
+          "archive_hash": "d910d9a9dc1252a793ca1837ac4f1080a64fca1f",
+          "filenames": [
+            "tar_1.35+dfsg.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/d910d9a9dc1252a793ca1837ac4f1080a64fca1f"
+        },
+        {
+          "archive_hash": "f0a9bdc3c47cf3b0e7864db3e7a8876a9d61ebf1",
+          "filenames": [
+            "tar_1.35+dfsg-3.1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/f0a9bdc3c47cf3b0e7864db3e7a8876a9d61ebf1"
+        }
+      ],
+      "response_sha256": "3b327468f4bed0165e9c01b55dd85c684ed713bf9633137e3d7066ed714ab02c",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "tzdata",
+      "source_version": "2026f-0+deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/tzdata/2026f-0%2Bdeb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "0d0a54d527c3dbf9b11ac02badbc445cdc10239f",
+          "filenames": [
+            "tzdata_2026f-0+deb13u1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/0d0a54d527c3dbf9b11ac02badbc445cdc10239f"
+        },
+        {
+          "archive_hash": "18ef1f36d1704f1613b31b56eeada48e16c9a3e7",
+          "filenames": [
+            "tzdata_2026f.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/18ef1f36d1704f1613b31b56eeada48e16c9a3e7"
+        },
+        {
+          "archive_hash": "97c9e345a2c4c28dc15f6a4449082efdc6e1209f",
+          "filenames": [
+            "tzdata_2026f-0+deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/97c9e345a2c4c28dc15f6a4449082efdc6e1209f"
+        },
+        {
+          "archive_hash": "a3c920bd1fec58a6071ae932df5ecbd02bbb35cf",
+          "filenames": [
+            "tzdata_2026f.orig.tar.gz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/a3c920bd1fec58a6071ae932df5ecbd02bbb35cf"
+        }
+      ],
+      "response_sha256": "af6b7618ff58c3bd186e7096dfb2f7b5ab4e4dc5c92f829b8a21483ae6b12350",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "util-linux",
+      "source_version": "2.41.5-0+deb13u1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/util-linux/2.41.5-0%2Bdeb13u1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "44d5f01ef357eca57a89f86125392fed89a8b14b",
+          "filenames": [
+            "util-linux_2.41.5-0+deb13u1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/44d5f01ef357eca57a89f86125392fed89a8b14b"
+        },
+        {
+          "archive_hash": "aad638b4dea74be6227238f5e6398a8f54daefb4",
+          "filenames": [
+            "util-linux_2.41.5.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/aad638b4dea74be6227238f5e6398a8f54daefb4"
+        },
+        {
+          "archive_hash": "af0f23320ed30c50ca540273f6f659b152be2c6f",
+          "filenames": [
+            "util-linux_2.41.5-0+deb13u1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/af0f23320ed30c50ca540273f6f659b152be2c6f"
+        }
+      ],
+      "response_sha256": "c4cb5c09a558b5bc0648ec725ad63b6e8655b6d817078f9cc7d38cae364d9551",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "xxhash",
+      "source_version": "0.8.3-2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/xxhash/0.8.3-2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "226be1e33182d1835530149ecbd67c4a6dc4cca8",
+          "filenames": [
+            "xxhash_0.8.3-2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/226be1e33182d1835530149ecbd67c4a6dc4cca8"
+        },
+        {
+          "archive_hash": "61e2b4577bb87fc219135cf9bd5b95b5e93e935d",
+          "filenames": [
+            "xxhash_0.8.3-2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/61e2b4577bb87fc219135cf9bd5b95b5e93e935d"
+        },
+        {
+          "archive_hash": "6caf7421bbcb2be76006f31ab514d484a8d8b628",
+          "filenames": [
+            "xxhash_0.8.3.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/6caf7421bbcb2be76006f31ab514d484a8d8b628"
+        }
+      ],
+      "response_sha256": "2abf60c00068168a62b931e37b0713df897511773f6038b128ad48ac5d837cce",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "xz-utils",
+      "source_version": "5.8.1-1+deb13u2",
+      "metadata_url": "https://snapshot.debian.org/mr/package/xz-utils/5.8.1-1%2Bdeb13u2/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "183b0cf1dce421176532909902d728165be3748b",
+          "filenames": [
+            "xz-utils_5.8.1-1+deb13u2.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/183b0cf1dce421176532909902d728165be3748b"
+        },
+        {
+          "archive_hash": "3658f92b0eec052a58ca69fa3c12c5b095a05fc6",
+          "filenames": [
+            "xz-utils_5.8.1.orig.tar.xz.asc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/3658f92b0eec052a58ca69fa3c12c5b095a05fc6"
+        },
+        {
+          "archive_hash": "4d9c41375f1fcc5f8ee0f803e8853257e576da7b",
+          "filenames": [
+            "xz-utils_5.8.1-1+deb13u2.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/4d9c41375f1fcc5f8ee0f803e8853257e576da7b"
+        },
+        {
+          "archive_hash": "c29df8058b6279bfab2744f3e79b2940229207a3",
+          "filenames": [
+            "xz-utils_5.8.1.orig.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/c29df8058b6279bfab2744f3e79b2940229207a3"
+        }
+      ],
+      "response_sha256": "818aa8ed335b6e7123c68c6c2996494da5dcfe62ca1c0a6b62cd469feae31b42",
+      "status": "exact_source_metadata_found"
+    },
+    {
+      "source_package": "zlib",
+      "source_version": "1:1.3.dfsg+really1.3.1-1",
+      "metadata_url": "https://snapshot.debian.org/mr/package/zlib/1%3A1.3.dfsg%2Breally1.3.1-1/srcfiles?fileinfo=1",
+      "metadata_confirmed": true,
+      "source_archives_downloaded": false,
+      "corresponding_source_verified": false,
+      "source_files": [
+        {
+          "archive_hash": "3b19b81105d3436095134a648c521b678905eaac",
+          "filenames": [
+            "zlib_1.3.dfsg+really1.3.1.orig.tar.gz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/3b19b81105d3436095134a648c521b678905eaac"
+        },
+        {
+          "archive_hash": "8b454f72def33b4a329489b8dcb2568ba0ccac69",
+          "filenames": [
+            "zlib_1.3.dfsg+really1.3.1-1.debian.tar.xz"
+          ],
+          "download_url": "https://snapshot.debian.org/file/8b454f72def33b4a329489b8dcb2568ba0ccac69"
+        },
+        {
+          "archive_hash": "f1d41173a0d8586644be4a5b9ee6185a794a767c",
+          "filenames": [
+            "zlib_1.3.dfsg+really1.3.1-1.dsc"
+          ],
+          "download_url": "https://snapshot.debian.org/file/f1d41173a0d8586644be4a5b9ee6185a794a767c"
+        }
+      ],
+      "response_sha256": "c8cd1c4dfccd25d8c480c495edda73a5779704fbd4746dc780d008d5ed9d830f",
+      "status": "exact_source_metadata_found"
+    }
+  ],
+  "python_source_entries": [
+    {
+      "package": "certifi",
+      "version": "2026.11.20",
+      "metadata_url": "https://pypi.org/pypi/certifi/2026.11.20/json",
+      "metadata_confirmed": true,
+      "source_distributions": [
+        {
+          "filename": "certifi-2026.11.20.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz",
+          "sha256": "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e",
+          "size_bytes": 128901
+        }
+      ],
+      "corresponding_source_verified": false,
+      "response_sha256": "6959a4fa5a31855d093cdd90f5724ea5403dbdcec1402b4b4f00a6825dfdd5f7",
+      "status": "source_distribution_metadata_found"
+    },
+    {
+      "package": "tqdm",
+      "version": "4.70.1",
+      "metadata_url": "https://pypi.org/pypi/tqdm/4.70.1/json",
+      "metadata_confirmed": true,
+      "source_distributions": [
+        {
+          "filename": "tqdm-4.70.1.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/0d/ea/b2a5bd54b28a324dae8211928b2d730b6547500342c7e6c6dea08bd0a485/tqdm-4.70.1.tar.gz",
+          "sha256": "cefd0eca11b2a37a3aee776544d4f4ae913f02688135b5556b8788dfa474afc4",
+          "size_bytes": 171846
+        }
+      ],
+      "corresponding_source_verified": false,
+      "response_sha256": "0589819a1bc3437c8f215d95f3f64ff24d602dc6a62598eb8d2e420c8e6a0b25",
+      "status": "source_distribution_metadata_found"
+    },
+    {
+      "package": "psycopg",
+      "version": "3.3.6",
+      "metadata_url": "https://pypi.org/pypi/psycopg/3.3.6/json",
+      "metadata_confirmed": true,
+      "source_distributions": [
+        {
+          "filename": "psycopg-3.3.6.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/76/26/3ea4ca5eaea1c0debcdf7ee7c1613fbe721dc27a03c461c0817ffd8a0601/psycopg-3.3.6.tar.gz",
+          "sha256": "c081f2250df751a943036e42db6df4571c66cd0aabe8291a7a506512b12007d2",
+          "size_bytes": 168171
+        }
+      ],
+      "corresponding_source_verified": false,
+      "response_sha256": "5ef869f0014986c45039c3391d89ab2968b5d6920e38eb168ba41d840dcf6da4",
+      "status": "source_distribution_metadata_found"
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.6",
+      "metadata_url": "https://pypi.org/pypi/psycopg-binary/3.3.6/json",
+      "metadata_confirmed": false,
+      "source_distributions": [],
+      "corresponding_source_verified": false,
+      "response_sha256": "2463b466940b6c753bdd5da9df500dbd35c7eaa422e1a4fb3c2c19ac057769c2",
+      "status": "no_source_distribution_listed"
+    },
+    {
+      "package": "scipy",
+      "version": "1.17.1",
+      "metadata_url": "https://pypi.org/pypi/scipy/1.17.1/json",
+      "metadata_confirmed": true,
+      "source_distributions": [
+        {
+          "filename": "scipy-1.17.1.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/7a/97/5a3609c4f8d58b039179648e62dd220f89864f56f7357f5d4f45c29eb2cc/scipy-1.17.1.tar.gz",
+          "sha256": "95d8e012d8cb8816c226aef832200b1d45109ed4464303e997c5b13122b297c0",
+          "size_bytes": 30573822
+        }
+      ],
+      "corresponding_source_verified": false,
+      "response_sha256": "5a0dc75a7c2399082d11c0af1ec97d39212a971cc5e73efac6d935a5359ff648",
+      "status": "source_distribution_metadata_found"
+    }
+  ],
+  "additional_source_reference": {
+    "package": "psycopg-c",
+    "version": "3.3.6",
+    "metadata_url": "https://pypi.org/pypi/psycopg-c/3.3.6/json",
+    "status": "Alternative source metadata previously confirmed; complete binary corresponding source not verified."
+  },
+  "source_archives_provided": false,
+  "complete_corresponding_source_verified": false
+}

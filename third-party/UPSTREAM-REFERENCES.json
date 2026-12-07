@@ -1,0 +1,168 @@
+{
+  "python_source_references": [
+    {
+      "package": "psycopg-c",
+      "version": "3.3.6",
+      "metadata_url": "https://pypi.org/pypi/psycopg-c/3.3.6/json",
+      "source_distributions": [
+        {
+          "filename": "psycopg_c-3.3.6.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/58/53/bf15aa48cd6f0ad0039b9f48681d2e76e8564d413af47b13fab50dd03555/psycopg_c-3.3.6.tar.gz",
+          "sha256": "29c568426ad61c1b702c7d73505c43ca2c9fc5d97a8431d8d9049e731e319ff8"
+        }
+      ],
+      "project_urls": {
+        "Changes": "https://psycopg.org/psycopg3/docs/news.html",
+        "Code": "https://github.com/psycopg/psycopg",
+        "Documentation": "https://psycopg.org/psycopg3/docs/",
+        "Funding": "https://github.com/sponsors/dvarrazzo",
+        "Homepage": "https://psycopg.org/",
+        "Issue Tracker": "https://github.com/psycopg/psycopg/issues"
+      }
+    },
+    {
+      "package": "numpy",
+      "version": "2.4.6",
+      "metadata_url": "https://pypi.org/pypi/numpy/2.4.6/json",
+      "source_distributions": [
+        {
+          "filename": "numpy-2.4.6.tar.gz",
+          "url": "https://files.pythonhosted.org/packages/d0/ad/fed0499ce6a338d2a03ebae59cd15093910c8875328855781952abf6c2fe/numpy-2.4.6.tar.gz",
+          "sha256": "f3a3570c4a2a16746ac2c31a7c7c7b0c186b95ce902e33db6f28094ed7387dda"
+        }
+      ],
+      "project_urls": {
+        "documentation": "https://numpy.org/doc/",
+        "download": "https://pypi.org/project/numpy/#files",
+        "homepage": "https://numpy.org",
+        "release notes": "https://numpy.org/doc/stable/release",
+        "source": "https://github.com/numpy/numpy",
+        "tracker": "https://github.com/numpy/numpy/issues"
+      }
+    },
+    {
+      "package": "scipy-openblas64",
+      "version": "0.3.31.188.0",
+      "metadata_url": "https://pypi.org/pypi/scipy-openblas64/0.3.31.188.0/json",
+      "source_distributions": [],
+      "project_urls": {
+        "homepage": "https://github.com/MacPython/openblas-libs",
+        "upstream": "https://github.com/OpenMathLib/OpenBLAS"
+      }
+    }
+  ],
+  "git_release_references": [
+    {
+      "component": "Psycopg 3.3.6",
+      "repository": "https://github.com/psycopg/psycopg.git",
+      "references": [
+        {
+          "object_id": "805587083d74fc73a51aa6c63bde9e81cf103ad4",
+          "ref": "refs/tags/3.3.6"
+        }
+      ]
+    },
+    {
+      "component": "OpenBLAS 0.3.30",
+      "repository": "https://github.com/OpenMathLib/OpenBLAS.git",
+      "references": [
+        {
+          "object_id": "993fad6aebbce34a97d3f8c34d6d79d35b64cc48",
+          "ref": "refs/tags/v0.3.30"
+        }
+      ]
+    },
+    {
+      "component": "SciPy OpenBLAS build",
+      "repository": "https://github.com/MacPython/openblas-libs.git",
+      "references": [
+        {
+          "object_id": "c3d7f3c5b4958b3e4d808197654f7186a7f2fa31",
+          "ref": "refs/tags/v0.3.30.0.0"
+        },
+        {
+          "object_id": "24557b4f39d4bef98e4f71c9f85858fd80abb6c7",
+          "ref": "refs/tags/v0.3.30.0.1"
+        },
+        {
+          "object_id": "5c480979affda8c52224ac9c1ed3f632d821b5ab",
+          "ref": "refs/tags/v0.3.30.0.2"
+        },
+        {
+          "object_id": "cce6ab505b51b86105ed8282c990d16a769b918c",
+          "ref": "refs/tags/v0.3.30.0.3"
+        },
+        {
+          "object_id": "ff7c5d2296768e3e5a9df930f5cf8e70ae9ccfc3",
+          "ref": "refs/tags/v0.3.30.0.4"
+        },
+        {
+          "object_id": "9548ddb7813170b06f2bd65d6473213a0e31208d",
+          "ref": "refs/tags/v0.3.30.0.5"
+        },
+        {
+          "object_id": "9e2960d113012f8b11eb115b725b282b9650cc35",
+          "ref": "refs/tags/v0.3.30.0.6"
+        },
+        {
+          "object_id": "2f333bd4a797eb3fbf1aff77668318ff126d351b",
+          "ref": "refs/tags/v0.3.30.0.7"
+        },
+        {
+          "object_id": "cc349923c809273389f49e582da3174e7a7b8ac4",
+          "ref": "refs/tags/v0.3.30.0.8"
+        },
+        {
+          "object_id": "24df7f88290ec0c23692513495276535d812e38d",
+          "ref": "refs/tags/v0.3.30.322.0"
+        },
+        {
+          "object_id": "64d8cf653928a18b6ffeb1b045e1acf65623bbc2",
+          "ref": "refs/tags/v0.3.30.349.0"
+        },
+        {
+          "object_id": "889ec4e2d267a3b820cacf83207dbe82a3c5cdc5",
+          "ref": "refs/tags/v0.3.30.359.2"
+        },
+        {
+          "object_id": "07f1ac7bf2933e43324a2d9a76293f6332af503a",
+          "ref": "refs/tags/v0.3.30.443.0"
+        },
+        {
+          "object_id": "861d6f9c9231ec986502c677f26c8a1ee235b1fa",
+          "ref": "refs/tags/v0.3.30.443.1"
+        }
+      ]
+    },
+    {
+      "component": "NumPy OpenBLAS build",
+      "repository": "https://github.com/MacPython/openblas-libs.git",
+      "references": [
+        {
+          "object_id": "d3e39d4cb640d4236df8f215bc717afa72c277d7",
+          "ref": "refs/tags/v0.3.31.188.0"
+        },
+        {
+          "object_id": "2387cb313f653b694d864f2d1d6888a26d7b2ba1",
+          "ref": "refs/tags/v0.3.31.188.0^{}"
+        }
+      ]
+    }
+  ],
+  "additional_upstream_references": [
+    {
+      "component": "PostgreSQL libpq",
+      "version": "18.6",
+      "source_directory": "https://ftp.postgresql.org/pub/source/v18.6/",
+      "source_archive": "https://ftp.postgresql.org/pub/source/v18.6/postgresql-18.6.tar.gz"
+    }
+  ],
+  "remaining_conditions": [
+    "Exact GCC runtime build/source correspondence",
+    "Other Psycopg wheel-vendored library source correspondence",
+    "Applicable GPL/LGPL source-provision arrangements"
+  ],
+  "source_archives_downloaded": false,
+  "complete_corresponding_source_verified": false,
+  "publication_authorized": false
+}
