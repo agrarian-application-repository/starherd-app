@@ -1,82 +1,172 @@
-# STAR-HERD — AGRARIAN Node 2
+# STAR-HERD
 
-STAR-HERD is an original research-prototype implementation
-developed within the AGRARIAN cascade funding framework.
+## Application overview
 
-This package contains the application source extracted from
-the functionally validated Node 2 AGRARIAN container image.
+STAR-HERD is an original, independently conceived and
+company-developed distributed livestock monitoring application.
+AGRARIAN serves as the designated Testbed environment for
+satellite-based communication testing of the STAR-HERD application.
 
-## Release identification
+The application processes drone imagery close to
+where it is captured and transmits compact,
+machine-readable observations rather than streaming
+raw imagery to a cloud service.
 
-Version: 0.2.0-node2-agrarian-manual.3
+Farmers can query recent livestock observations
+through a responsive browser-based application
+and receive concise, evidence-linked answers.
 
-Target architecture: Linux/AMD64.
+## Node Type
 
-## Application functionality
+STAR-HERD follows a distributed edge-satellite-cloud architecture.
 
-Node 2 provides structured observation ingestion,
-persistent CDS integration, semantic matching,
-question-specific retrieval and compact semantic responses.
+- Node 1: UAV/edge-based offline GPU inference and context delivery.
+- Node 2: AGRARIAN satellite Testbed semantic backend,
+  running on Linux/AMD64 without requiring a GPU.
+- Node 3: Farmer-facing application hosted separately.
 
-The implementation supports constrained communication
-environments and persistent client-side delivery mechanisms
-provided by the separate STAR-HERD client components.
+The primary AGRARIAN container image corresponds to Node 2.
 
-## Integrated local validation
+## Application Objective
 
-The accepted image was validated in a cross-machine
-environment using a Linux workstation and a Mac.
+Enable bandwidth-efficient, evidence-linked livestock monitoring
+through on-board image analysis, compact semantic context
+transmission and lightweight semantic retrieval.
 
-Validation included five actual Model 3 observation payloads,
-25 controlled semantic queries, persistent database
-reconciliation and automatic interruption recovery.
+## Use Case Description
 
-The validation used an isolated synthetic PostgreSQL CDS
-and protected SSH forwarding.
+The livestock monitoring use case supports farmers in reviewing
+recent UAV observations without requiring continuous transmission
+of raw imagery.
 
-Actual AGRARIAN Testbed connectivity and satellite operation
-have not yet been established for this release.
+Durable buffering and retransmission support operation across
+temporary communication interruptions.
 
-## Package scope
+## Distributed architecture
 
-The package includes the Node 2 application source,
-schemas, dependency requirements, model references
-and original packaged licence notices.
+The application comprises three interconnected nodes.
 
-Node 1, Node 3, proprietary model adaptations,
-development history and operational credentials
-are not included.
+### Node 1 - Edge inference and context delivery
 
-This source snapshot is not a standalone reproducible
-Docker build package.
+- On-board livestock image processing.
+- GPU-accelerated multimodal inference.
+- Livestock presence, estimated count and spatial
+  grouping information.
+- Compact machine-readable context generation.
+- Persistent local buffering and automatic retry
+  during temporary communication interruptions.
+- Verified delivery acknowledgement.
 
-## Licensing
+### Node 2 - Semantic backend
 
-See LICENSING.md and the original notices in licenses/.
+- Authenticated TCP context ingestion.
+- Conversion of compact observations into the
+  supported CDS representation.
+- External PostgreSQL-based CDS storage.
+- Semantic retrieval and evidence-grounded
+  answer generation.
+- Offline operation of the bundled semantic
+  embedding model.
+- No authoritative observation storage within
+  the backend container.
 
-Applicable third-party licensing conditions remain in force.
+### Node 3 - Farmer application
 
-This document does not grant additional permissions or
-revoke previously validly granted permissions.
+- Responsive desktop and mobile browser interface.
+- Mission and observation selection.
+- Observation history and period filtering.
+- Location, timestamp and livestock information.
+- Five predefined semantic query categories.
+- Persistent query buffering and automatic retry.
+- Authenticated communication with the backend.
 
+## Farmer queries
 
+The application supports five question categories:
 
-## Publication and container distribution
+1. Isolation
+2. Lameness
+3. Latest observation
+4. Mission summary
+5. Observations needing review
 
-This repository contains the validated Node 2 AGRARIAN
-application source snapshot and supporting documentation.
+Answers reflect the available observation evidence.
+They do not establish clinical diagnoses or confirm
+animal health.
 
-The earlier automated container build workflow has been
-retired from this release snapshot.
+## Communication
 
-The intended deployment artifact is the separately
-validated Linux/AMD64 container image, version
-0.2.0-node2-agrarian-manual.3.
+Node 1 and Node 3 communicate with Node 2 through
+authenticated TCP sockets over approved protected
+network routes.
 
-Availability of this source snapshot does not establish
-availability of the corresponding container image.
+Persistent buffering on the edge nodes supports
+information delivery during temporary connectivity
+interruptions.
 
-See DEPLOYMENT.md for runtime provisioning guidance
-and third-party/ for applicable notices and source
-references.
+Node 2 retrieves and stores authoritative application
+data through the external CDS.
 
+## Publication scope
+
+STAR-HERD comprises three interconnected nodes.
+This repository currently provides the implementation
+required for deployment of Node 2 within the AGRARIAN
+Testbed environment.
+
+Node 1 and Node 3 directories are reserved placeholders.
+Their implementations and deployment assets are maintained
+separately.
+
+## Deployment components
+
+| Component | Location |
+| --- | --- |
+| Application entry point | src/app.py |
+| Node 2 semantic backend | src/node2/ |
+| Required shared modules | src/shared/ |
+| Dependencies | dependencies/ |
+| Deployment instructions | DEPLOYMENT.md |
+| Information exchange schemas | docs/schemas/ |
+
+## Use instructions
+
+The published application targets Linux/AMD64
+and runs as a non-root container.
+
+Node 2 communicates through authenticated TCP
+on port 8000 and uses external PostgreSQL-based CDS
+for authoritative application storage.
+
+The validated Node 2 container image is published to GHCR:
+
+`ghcr.io/agrarian-application-repository/starherd-app:latest`
+
+See [Node 2 deployment instructions](DEPLOYMENT.md)
+for runtime requirements.
+
+## Configuration
+
+Node 2 configuration templates are provided in
+[configuration/](configuration/).
+
+Actual credentials, service tokens, network endpoints
+and operational identifiers must be supplied privately.
+
+Offline template syntax validation:
+
+    python3 -B configuration/check_templates.py
+
+Operational configuration must not be committed
+or embedded into container images.
+
+## Model artifacts
+
+The Node 2 semantic embedding model is identified
+and integrity-checked through the pinned
+[src/node2/deployment/model-lock.json](src/node2/deployment/model-lock.json).
+
+## License
+
+See [LICENSE](LICENSE), [LICENSING.md](LICENSING.md)
+and the applicable [model licensing notices](licenses/).
